@@ -1,0 +1,97 @@
+.container{
+    background-color: #fff;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: 1fr 10fr 1.5fr;
+    width: 30vw;
+}
+
+/* heading  */
+.heading{
+    padding: 6px;
+    box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 18px;
+    position: sticky;
+    top: 0;
+}
+
+/* close button  */
+.heading div:hover{
+    cursor: pointer;
+}
+
+/* address form container  */
+.addressFormContainer{
+    padding: 20px 25px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: scroll;
+    height: 100%;
+}
+
+.addressFormContainer::-webkit-scrollbar {
+  display: none;
+}
+
+/* address type  */
+.addressType{
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    width: 100%;
+}
+
+.addressType h5, .userDetailsContainer h5{
+    color: #616161;
+    font-family: var(--second-font);
+    font-size: 13px;
+}
+
+/* building details  */
+.buildingDetails{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* user details container  */
+.userDetailsContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.userDetailForm{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* button  */
+.savedButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    position: sticky;
+    bottom: 0;
+    padding: 2px;
+    width: 100%;
+}
+
+
+
+
+
+

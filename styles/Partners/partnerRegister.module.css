@@ -1,0 +1,202 @@
+.container {
+  height: 85vh;
+  background-color: #a2f3a963;
+  display: flex;
+  padding: 40px 40px;
+  justify-content: center;
+  column-gap: 25px;
+  overflow: auto;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+/* registration step container  */
+.regStepContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border: 0;
+  border-radius: 20px;
+  padding: 15px;
+  height: 90%;
+  row-gap: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  position: sticky;
+  top: 0;
+}
+
+.regStepContainer h2 {
+  width: 100%;
+  padding: 10px 0px;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: var(--font-heading);
+  color: #546e7a;
+}
+
+/* information container  */
+/* register account  */
+.accountRegContainer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+/* mobile verify container  */
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40vw;
+  background-color: #fff;
+  border: 0;
+  border-radius: 15px;
+  flex-direction: column;
+  padding: 35px;
+  row-gap: 60px;
+}
+
+.loginContainer h1 {
+  font-family: var(--font-heading);
+  color: #37474f;
+  font-size: 1.87rem;
+}
+
+.mobileNumber {
+  border: 0.5px solid black;
+  padding: 15px 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--second-font);
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.mobileNumber span {
+  font-size: 14px;
+}
+
+.mobileNumber input {
+  outline: none;
+  border: 0;
+  margin-left: 10px;
+  width: 230px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--darkGrey-color);
+  letter-spacing: 0.7px;
+}
+
+/* otp container  */
+.otpWindowContainer {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 15px;
+  width: 40vw;
+  background-color: #fff;
+  border: 0;
+  border-radius: 15px;
+}
+
+/* heading  */
+.otpHeading h2 {
+  font-family: var(--font-heading);
+  color: #37474f;
+  font-size: 1.87rem;
+  letter-spacing: 0.5px;
+}
+
+.message {
+  font-size: 16px;
+  font-family: var(--second-font);
+  letter-spacing: 0.3px;
+  margin-bottom: 10px;
+}
+
+.message span {
+  font-weight: 600;
+}
+
+/* invalid otp message  */
+.invalidOtpMsg {
+  color: red;
+  font-family: var(--second-font);
+  font-size: 14px;
+  height: 17px;
+}
+
+/* timer and resend  */
+.countDown {
+  font-family: var(--second-font);
+  font-size: 16px;
+}
+
+.timer {
+  letter-spacing: 1.5px;
+}
+
+.resend {
+  color: var(--darkgreen-color);
+  letter-spacing: 0.4px;
+}
+
+.resend:hover {
+  cursor: pointer;
+}
+
+/* exit button  */
+.backButton {
+  width: 100%;
+  padding-left: 10px;
+}
+
+.backIcon:hover {
+  cursor: pointer;
+}
+
+/* store information container  */
+.storeInfoContainer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  padding-bottom: 6rem;
+}
+
+/*  styles for add products */
+.inputContainer {
+  background-color: #fff;
+  width: 40vw;
+  border-radius: 10px;
+  padding: 20px 30px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 18px;
+}
+
+.inputContainer h3{
+  font-size: 1.6rem;
+  font-family: var(--font-heading);
+  color: #455a64;
+}
+
+.inputContainer h4{
+  font-size: 1.2rem;
+  font-family: var(--font-heading);
+  color: #455a64;
+}
+
+/* days button  */
+.dayButton{
+  border: 1px solid black;
+  border-radius: 10px;
+  padding-left: 8px;
+}
+
+

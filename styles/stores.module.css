@@ -1,0 +1,19 @@
+/* main container  */
+.container {
+  padding: 30px;
+  background-color: #e8f5e9;
+  height: 100%;
+  overflow-y: scroll;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+/* sub container  */
+.subContainer {
+  background-color: #fff;
+  border-radius: 15px;
+  height: 100%;
+  width: 100%;
+}

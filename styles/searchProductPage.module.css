@@ -1,0 +1,93 @@
+@media (min-width: 1001px) {
+  .searchProductPageContainer {
+    min-height: 80vh;
+    padding: 0 9%;
+    margin-bottom: 25px;
+  }
+
+  /* suggestion& history container  */
+  .suggestionConatiner {
+    padding: 15px 0;
+  }
+
+  /* history  */
+  .historyContainer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .historyHead {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    justify-content: space-between;
+  }
+
+  .historyHead2 {
+    display: flex;
+    align-items: center;
+  }
+
+  .historyHead h3 {
+    font-family: var(--font-heading);
+    margin-left: 12px;
+    font-size: 15px;
+    letter-spacing: 0.6px;
+  }
+
+  .historyHead span {
+    font-size: 14px;
+    font-family: var(--third-font);
+    color: var(--darkgreen-color);
+  }
+
+  .historyHead span:hover {
+    cursor: pointer;
+  }
+
+  /* search histories  */
+  .history {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 7px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px;
+    font-family: var(--third-font);
+    font-size: 15px;
+    color: #757575;
+    letter-spacing: 0.4px;
+  }
+
+  .history:hover {
+    cursor: pointer;
+  }
+
+  /* products conatiner  */
+  .productsConatiner {
+  }
+
+  .productsConatinerHead {
+    padding-top: 8px;
+  }
+
+  .productsConatinerHead h3 {
+    font-family: var(--font-heading);
+    font-size: 15px;
+    letter-spacing: 0.5px;
+  }
+
+  /* products  */
+  .productsBox {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+
+
+
+
+}

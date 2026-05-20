@@ -1,0 +1,73 @@
+/* main container  */
+.container {
+  padding: 20px;
+  background-color: #e8f5e9;
+  height: 100%;
+  overflow-y: scroll;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+/* sales summary container  */
+.salesSummeryContainer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+
+.summery {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 8px;
+}
+
+.salesSummeryContainer div h1 {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  color: #757575;
+}
+
+.salesSummeryContainer div h3 {
+    font-size: 16px;
+    font-family: var(--second-font);
+    color: #9E9E9E;
+}
+
+/* data  */
+.todaySalesData{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* icons  */
+.icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  border: 0;
+  border-radius: 50%;
+  background-color: red;
+}
+
+.salesValue{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  row-gap: 8px;
+}
+
+.salesValue h2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: -1px;
+  font-family: var(--second-font);
+}
+

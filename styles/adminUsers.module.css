@@ -1,0 +1,32 @@
+/* main container  */
+.container {
+  padding: 20px;
+  background-color: #e8f5e9;
+  height: 100%;
+  overflow-y: scroll;
+  border: 0;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+/* sub container  */
+.subContainer {
+  background-color: #fff;
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 0.6fr 7fr 0.88fr;
+  border-radius: 10px;
+}
+
+/* user count  */
+.usersCount {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  font-family: var(--third-font);
+  font-size: 14px;
+  color: #78909c;
+}
